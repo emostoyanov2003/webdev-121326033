@@ -1,0 +1,126 @@
+/*
+ * Extensions for the university-only screens, accessibility and small
+ * layout repairs. Do not restyle the original theme here.
+ */
+*,*::before,*::after {box-sizing:border-box;}
+html {scroll-padding-bottom:calc(var(--cookie-inset) + var(--space-2));}
+body {background-color:var(--canvas);overflow-wrap:anywhere;}
+[hidden] {display:none!important;}
+img,svg {max-width:100%;}
+header h3 img {width:auto;object-fit:contain;}
+a,button,input,textarea,select {max-width:100%;min-width:0;}
+/* Original controls retain their appearance. Only keyboard focus gains a
+ * visible indicator; the original custom checkmark is not replaced. */
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,[tabindex]:focus-visible {
+    outline:3px solid var(--focus);outline-offset:3px;
+}
+.container input:focus-visible ~ .checkmark {outline:3px solid var(--focus);outline-offset:3px;}
+.container input:disabled ~ .checkmark {opacity:.6;}
+input,textarea {user-select:text;}
+p, div, span {overflow-wrap:anywhere;}
+.skip-link,.visually-hidden {position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden;}
+.skip-link:focus {left:var(--space-2);top:var(--space-2);width:auto;height:auto;padding:var(--space-2);background:var(--surface);color:var(--ink);z-index:10000;}
+/* The real button uses the same visual markup and bar spacing as the
+ * original checkbox/label navigation, with aria-expanded and Escape. */
+.nav-toggle-button {font:inherit;}
+.burger_menu_container .bar1,.burger_menu_container .bar2,.burger_menu_container .bar3 {display:block;}
+.nav-toggle-button[aria-expanded=true] .bar1 {transform:translate(0,11px) rotate(-45deg);}
+.nav-toggle-button[aria-expanded=true] .bar2 {opacity:0;}
+.nav-toggle-button[aria-expanded=true] .bar3 {transform:translate(0,-11px) rotate(45deg);}
+.mobile_nav,.sub_menu {max-width:100%;}
+.academic_year_selector label {font-weight:400;}
+.academic_year_selector form {max-width:100%;}
+/* One-line buttons and form controls keep exactly the original height.
+ * Only multi-line/new actions may grow to prevent clipped text. */
+.universal_button {min-height:35px;height:auto;max-width:100%;line-height:1.25;text-align:center;white-space:normal;}
+.universal_form form button.universal_button,input[type=submit] {min-height:50px;height:auto;}
+.row .universal_button {min-height:35px;}
+.title_container>* {max-width:100%;min-width:0;}
+.title_buttons_container {flex-wrap:wrap;max-width:100%;min-width:0;}
+.title_buttons_container>* {max-width:100%;}
+.search_form>* {min-width:0;max-width:100%;}
+.universal_form {min-width:0;}
+.universal_form>* {max-width:100%;}
+.universal_form form {min-width:0;}
+.row_p,.row_buttons_container {min-width:0;max-width:100%;}
+.row_buttons_container>* {max-width:100%;}
+.pagination {flex-wrap:wrap;overflow:visible;}
+.pagination .page-link {width:35px;}
+.page-loader {pointer-events:none;}
+/* Fixed original cookie notice. Scroll padding allows keyboard focus to
+ * reach controls underneath the notice without changing document spacing. */
+.cookie-banner p {margin:0;}
+.cookie-banner form {max-width:100%;}
+.cookie-banner .universal_button {font-size:inherit;min-height:35px;}
+/* Original secondary action gradient (e.g. clear filters). */
+.secondary-button {background:var(--secondary-gradient);}
+input:not([type]) {font-family:var(--font-body);font-size:18px;padding:7px 12px;border:2px solid var(--brand);height:40px;width:100%;border-radius:15px;}
+textarea {font-family:var(--font-body);font-size:var(--font-input);width:100%;min-height:80px;padding:7px 12px;border:2px solid var(--brand);border-radius:var(--radius-field);resize:vertical;}
+input[type=checkbox]:not(.container input),input[type=radio] {accent-color:var(--brand);}
+input:disabled,select:disabled,button:disabled {cursor:not-allowed;}
+/* New course messages follow the original flash-message design. */
+.course-message {padding:12px 16px;margin:10px 0 18px;border-radius:10px;background:var(--subtle);color:var(--ink);text-align:left;}
+.success-message {background:var(--success-note);}
+.error-message {background:var(--error-note);}
+.loading-message,.empty-message {background:var(--subtle);}
+.demo-banner {font-size:16px;margin-bottom:var(--space-3);color:var(--muted);}
+.course-hint {font-size:18px;color:var(--muted);}
+.status-pill,.status-badge {font-weight:bold;display:inline;color:var(--ink);}
+.child-row.is-paid,.enrollment-row.approved,.fee-record.is-paid {background:var(--positive-bg);}
+.child-row.is-unpaid,.enrollment-row.rejected,.fee-record.is-unpaid {background:var(--negative-bg);}
+.enrollment-row.pending {background:var(--warning-bg);}
+.balance-line {color:var(--ink);}
+.course-summary {margin:var(--space-2) 0 var(--space-4);}
+.course-summary [data-summary-status] {margin:0;padding:7px;flex:1 1 50%;border-radius:10px;max-width:100%;}
+.course-summary button {margin:7px;}
+/* New monthly-fee view uses the original flat records and information
+ * hierarchy, not a separate card/dashboard visual language. */
+.fee-record .row_p {width:100%;}
+.fee-breakdown {margin:var(--space-2) 0;width:100%;}
+.fee-breakdown p {margin:0;}
+.fee-explanation-group {width:100%;margin:var(--space-2) 0;}
+.explanation-box {background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);padding:var(--space-3);width:100%;}
+.explanation-label {display:block;margin-bottom:var(--space-1);}
+.explanation-box small {display:block;margin-top:var(--space-1);font-size:15px;}
+.checkout-amount {font-size:var(--font-label);font-weight:bold;text-align:center;}
+.oauth-block,.mcp-panel {width:100%;margin-top:var(--space-4);}
+.oauth-block .universal_button {margin:var(--space-2) auto;min-height:50px;width:80%;border-radius:var(--radius-field);}
+.oauth-block p {font-size:16px;text-align:center;}
+.mcp-panel summary {cursor:pointer;font-weight:bold;}
+.mcp-actions {display:flex;flex-wrap:wrap;gap:var(--space-2);margin:var(--space-3) 0;}
+.mcp-panel .mcp-actions form,.mcp-panel .mcp-actions .universal_button {width:auto;margin:0;}
+.mcp-queries {min-width:0;margin:var(--space-3) 0;padding:0;border:0;}
+.mcp-queries legend {font-size:var(--font-label);font-weight:bold;margin-bottom:var(--space-2);}
+.mcp-queries select {width:100%;}
+.mcp-result li {padding:var(--space-2) 0;border-bottom:1px solid var(--border);}
+.mcp-panel pre {padding:var(--space-3);background:var(--subtle);border-radius:var(--radius-md);font-size:var(--font-sm);white-space:pre-wrap;overflow-wrap:anywhere;user-select:text;}
+.readonly-field {border:2px solid var(--border);padding:7px 12px;border-radius:var(--radius-field);}
+.search-actions {display:flex;flex-wrap:wrap;gap:10px;}
+.month-field {display:flex;flex-direction:column;}
+/* New responsive attendance alternate: original table on desktop, original
+ * row/line treatment for small screens as the assignment requires. */
+.attendance-cards {display:none;}
+.attendance-card {padding:7px;border-bottom:2px solid var(--ink);}
+.attendance-dates {display:flex;flex-wrap:wrap;gap:var(--space-2);}
+.attendance-dates .status-pill {font-size:16px;font-weight:normal;background:var(--positive-bg);padding:3px 7px;border-radius:4px;}
+.attendance-list {width:100%;}
+footer > span {text-align:center;}
+@media(prefers-reduced-motion:reduce) {*,*::before,*::after {scroll-behavior:auto!important;transition:none!important;}.loader-spinner {animation:none!important;}}
+@media(max-width:1100px) {
+    .attendance-scroll {display:none;}
+    .attendance-cards {display:block;}
+}
+@media(max-width:1050px) {
+    .universal_button:hover,.sub_menu_button:hover {transform:none;}
+    .course-summary button {margin:7px 0;}
+}
+@media(max-width:768px) {
+    .sub_menu.is-open {display:flex;}
+    .sub_menu form {width:100%;}
+    .sub_menu .sub_menu_button {height:35px;min-height:35px;white-space:normal;}
+}
+@media(max-width:700px) {
+    .search-form > *,.search_form > * {max-width:100%;}
+    .course-summary [data-summary-status] {flex:1 1 100%;}
+    .universal_form form .universal_button:not(.remove-group) {max-width:100%;}
+}

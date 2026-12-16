@@ -1,0 +1,115 @@
+Observed 2026-11-26; local isolated tests; no external provider calls.
+
+PHPUnit 12.4.0 by Sebastian Bergmann and contributors.
+Runtime:       PHP 8.4.28 with Xdebug 3.4.5
+OK (28 tests, 358 assertions)
+  Methods: 80.15% (210/262)
+  Lines:   92.75% (1356/1462)
+  Methods:  50.00% ( 1/ 2)   Lines:  84.21% ( 16/ 19)
+  Methods: 100.00% (14/14)   Lines: 100.00% ( 21/ 21)
+  Methods:  50.00% ( 1/ 2)   Lines:  50.00% (  2/  4)
+  Methods: 100.00% ( 2/ 2)   Lines: 100.00% ( 19/ 19)
+  Methods:  77.78% ( 7/ 9)   Lines:  88.35% ( 91/103)
+  Methods:  75.00% (12/16)   Lines:  82.54% ( 52/ 63)
+  Methods:  66.67% ( 2/ 3)   Lines:  96.30% ( 26/ 27)
+  Methods: 100.00% ( 2/ 2)   Lines: 100.00% (  6/  6)
+  Methods: 100.00% ( 2/ 2)   Lines: 100.00% ( 14/ 14)
+  Methods:  83.33% ( 5/ 6)   Lines:  85.71% ( 12/ 14)
+  Methods:  77.78% (14/18)   Lines:  89.80% ( 88/ 98)
+  Methods: 100.00% ( 8/ 8)   Lines: 100.00% ( 22/ 22)
+  Methods:  90.00% ( 9/10)   Lines:  97.31% (181/186)
+  Methods:  60.00% ( 3/ 5)   Lines:  93.55% ( 29/ 31)
+  Methods:   0.00% ( 0/ 1)   Lines:  50.00% (  1/  2)
+  Methods: 100.00% ( 1/ 1)   Lines: 100.00% ( 11/ 11)
+  Methods: 100.00% ( 1/ 1)   Lines: 100.00% (  2/  2)
+  Methods: 100.00% ( 1/ 1)   Lines: 100.00% (  1/  1)
+  Methods: 100.00% (10/10)   Lines: 100.00% ( 22/ 22)
+  Methods:  60.00% ( 3/ 5)   Lines:  50.00% (  3/  6)
+  Methods:  75.00% ( 3/ 4)   Lines:  93.33% ( 14/ 15)
+  Methods:  80.00% ( 4/ 5)   Lines:  90.91% ( 10/ 11)
+  Methods:  50.00% ( 1/ 2)   Lines:  50.00% (  1/  2)
+  Methods: 100.00% ( 2/ 2)   Lines: 100.00% (  2/  2)
+  Methods: 100.00% ( 4/ 4)   Lines: 100.00% ( 13/ 13)
+  Methods: 100.00% ( 3/ 3)   Lines: 100.00% (  9/  9)
+  Methods: 100.00% ( 3/ 3)   Lines: 100.00% (  7/  7)
+  Methods: 100.00% ( 3/ 3)   Lines: 100.00% (  7/  7)
+  Methods: 100.00% ( 1/ 1)   Lines: 100.00% (  4/  4)
+  Methods:  66.67% ( 2/ 3)   Lines:  40.00% (  2/  5)
+  Methods:  50.00% ( 1/ 2)   Lines:  83.33% (  5/  6)
+  Methods: 100.00% ( 4/ 4)   Lines: 100.00% (  8/  8)
+  Methods: 100.00% ( 3/ 3)   Lines: 100.00% ( 10/ 10)
+  Methods: 100.00% ( 2/ 2)   Lines: 100.00% ( 30/ 30)
+  Methods:  60.00% ( 3/ 5)   Lines:  92.31% ( 24/ 26)
+  Methods: 100.00% ( 2/ 2)   Lines: 100.00% (  3/  3)
+  Methods: 100.00% (11/11)   Lines: 100.00% ( 20/ 20)
+  Methods:  50.00% ( 3/ 6)   Lines:  94.83% ( 55/ 58)
+  Methods:  80.00% ( 4/ 5)   Lines:  94.64% ( 53/ 56)
+  Methods:  80.00% ( 4/ 5)   Lines:  97.44% ( 38/ 39)
+  Methods:  50.00% ( 2/ 4)   Lines:  74.47% ( 35/ 47)
+  Methods:  66.67% ( 6/ 9)   Lines:  85.96% ( 49/ 57)
+  Methods:  81.82% ( 9/11)   Lines:  97.96% ( 96/ 98)
+  Methods:  70.00% ( 7/10)   Lines:  94.83% ( 55/ 58)
+  Methods:  75.00% ( 3/ 4)   Lines:  96.15% ( 50/ 52)
+  Methods:  50.00% ( 2/ 4)   Lines:  94.29% ( 33/ 35)
+  Methods:  83.33% ( 5/ 6)   Lines:  97.73% ( 43/ 44)
+  Methods:  70.59% (12/17)   Lines:  88.52% ( 54/ 61)
+  Methods: 100.00% ( 3/ 3)   Lines: 100.00% (  7/  7)
+PHP application line coverage: 92.75% (1356/1462); required: 80%
+✔ [AC-15] initialize, notification, ping and discovery (2.024443ms)
+✔ [AC-15] domain tool uses the same REST endpoint and the supplied user token (1.680955ms)
+✔ [AC-15] normal errors do not terminate the protocol (4.741334ms)
+✔ [AC-15] exercise tools and absent/expired user session (1.260011ms)
+✔ [AC-21] four summary states and a retry use the REST API (118.828693ms)
+✔ [AC-21] REST form progress, success, validation and readable error (44.1549ms)
+✔ [AC-21] keyboard-accessible menu and form control names (14.557876ms)
+✔ [AC-7] AI UI shows progress, verified explanation, safe fallback and network error (72.030857ms)
+ℹ tests 8
+ℹ pass 8
+ℹ fail 0
+ℹ file            | line % | branch % | funcs % | uncovered lines
+ℹ  server.js      | 100.00 |    93.59 |   96.00 | 
+ℹ   course-api.js |  99.22 |    78.13 |   90.00 | 45
+ℹ all files       |  99.58 |    86.62 |   93.33 | 
+
+MariaDB run:
+PHPUnit 12.4.0 by Sebastian Bergmann and contributors.
+Runtime:       PHP 8.4.28
+Time: 00:04.399, Memory: 87.00 MB
+OK (28 tests, 358 assertions)
+
+Migrations: 000000 through 000006.
+HTTP health: {"status":"ok"}
+
+
+Observed 2026-11-27; follow-up AI-on-demand and neutral-branding regression.
+SQLite: OK (30 tests, 496 assertions)
+MariaDB 11.8.9: OK (30 tests, 496 assertions)
+PHP application line coverage: 92.75% (1356/1462); required: 80%
+Node tests: 8 passed, 0 failed
+Node coverage: 99.60% lines, 85.42% branches, 93.33% functions
+course-api.js: 99.27% lines, 75.76% branches, 90.00% functions
+mcp-server/server.js: 100.00% lines, 93.59% branches, 96.00% functions
+AC-7: idle state hidden, zero calls on initial page load; progress, valid UI fixture, backend template, retry and failed network; panels independent.
+Vite build: passed.
+Course traceability: 21 unique acceptance criteria have named tests, public URL still PENDING.
+No external provider requests or real personal data.
+Browser audit: 129 viewport checks, 0 horizontal overflows, 0 automatically detected contrast violations in selected high-contrast mode; 22 color pairs, minimum 4.65:1. AI-on-demand and all retained workflows passed.
+
+
+Observed 2026-11-27; structured AI explanation reliability and safe CLI diagnostics.
+SQLite: OK (54 tests, 674 assertions)
+MariaDB 11.8.9: OK (54 tests, 674 assertions)
+PHP application line coverage: 93.10% (1417/1522); required: 80%
+Node tests: 8 passed, 0 failed; JS/MCP lines 99.60%, branches 85.42%, functions 93.33%
+AC-7: mandatory structured phrases and verified facts; correct rendering in both layouts; valid-only cache, cache failures, configuration and CLI diagnostics; HTTP/quota/rate-limit/TLS/DNS/timeout, refusals, invalid JSON and response validation. Provider is HTTP fake, no real API key or records used.
+Course traceability: 21 unique criteria, public URL pending.
+Frontend unchanged; last browser audit remains the 129-check on-demand UI audit.
+
+Observed 2026-11-27; small logo: 256x256 RGBA PNG, original wordmark unchanged. SQLite: OK (54 tests, 708 assertions). Guest and all-role favicon references and PDF receipt checked. No database or application services modified.
+Vite manifest unchanged after rebuild. Coverage rerun: PHP 93.10% (1417/1522); 8 JS/MCP tests passed; JS/MCP 99.60% lines. No provider calls.
+
+
+Observed 2026-11-27; Stripe sandbox setup.
+SQLite: OK (58 tests, 805 assertions); MariaDB 11.8.9: OK (58 tests, 805 assertions).
+PHP application line coverage: 93.02% (1465/1575). Node tests: 8 passed, JS/MCP 99.60% line coverage.
+AC-20/AC-8: actual Stripe SDK with isolated transport; GET-only test-only diagnostics and safe categories, demo-to-test transition, exact EUR checkout, cancel/resume and signed duplicate webhook, PDF, no cross-mode retrieval or retirement of live orders. Vite manifest unchanged. No actual external payment or provider credentials used. Local sandbox payment pending owner configuration.

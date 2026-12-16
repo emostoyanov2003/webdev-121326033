@@ -1,0 +1,26 @@
+{
+    "$schema": "https://json.schemastore.org/package.json",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite",
+        "mcp": "node mcp-server/server.js",
+        "test": "php vendor/bin/phpunit --testdox && node --test mcp-server/server.test.js tests/frontend/course-api.test.js tests/frontend/mcp-demo.test.js",
+        "coverage": "php scripts/coverage.php && node --test --experimental-test-coverage --test-coverage-include=\"mcp-server/server.js\" --test-coverage-include=\"mcp-server/laravel-read.js\" --test-coverage-include=\"resources/js/course-api.js\" --test-coverage-include=\"resources/js/mcp-protocol.js\" --test-coverage-include=\"resources/js/mcp-demo.js\" --test-coverage-lines=80 mcp-server/server.test.js tests/frontend/course-api.test.js tests/frontend/mcp-demo.test.js"
+    },
+    "devDependencies": {
+        "@fortawesome/fontawesome-free": "^6.7.2",
+        "@tailwindcss/postcss": "^4.3.3",
+        "@tailwindcss/vite": "^4.0.0",
+        "autoprefixer": "^10.5.4",
+        "axe-core": "^4.10.3",
+        "axios": "^1.11.0",
+        "concurrently": "^9.0.1",
+        "jsdom": "^26.1.0",
+        "laravel-vite-plugin": "^2.0.1",
+        "postcss": "^8.5.26",
+        "tailwindcss": "^4.0.0",
+        "vite": "^7.1.12"
+    }
+}

@@ -1,0 +1,8 @@
+/* Original visual reference first; only the course additions follow it. */
+@import './original_fonts.css';
+@import '../fonts/icons/fa6/css/all.min.css';
+@import '../fonts/icons/fa4/css/font-awesome.min.css';
+@import '../fonts/icons/material/filled.css';
+@import './legacy_theme_tokens.css';
+@import './legacy_system1.css';
+@import './course_extensions.css';

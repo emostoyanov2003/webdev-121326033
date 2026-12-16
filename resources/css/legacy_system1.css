@@ -1,0 +1,836 @@
+/* Reference: System 1 stylesheet supplied in app(1).zip.
+ * Original declarations, dimensions and default foregrounds retained.
+ * No remote font loads or unavailable background image.
+ */
+/*Added fonts*/
+
+/* width */
+::-webkit-scrollbar {
+	width: 5px;
+}
+  
+/* Track */
+::-webkit-scrollbar-track {
+	background-color: none; 
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+	background-color: rgb(172, 159, 159); 
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+	background-color: rgb(172, 159, 159); 
+}
+button:focus {
+	outline: 0;
+}
+
+input:focus {
+	outline: 0;
+}
+
+select:focus {
+	outline: 0px;
+}
+
+textarea:focus {
+	outline: 0;
+}
+input, textarea, button, select, a, img {
+	-webkit-tap-highlight-color: transparent;
+	-webkit-touch-callout: none;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+}
+div, input, select, textarea, button, a, p, img, footer, label {
+	-webkit-box-sizing: border-box; /* Safari/Chrome, other WebKit */
+	-moz-box-sizing: border-box; /* Firefox, other Gecko */
+	box-sizing: border-box; /* Opera/IE 8+ */
+	-webkit-tap-highlight-color: transparent;
+}
+body {
+	background-repeat: no-repeat;
+	background-position: center top;
+	/*background-position: center top 50px;*/
+	background-attachment: fixed;
+	background-size: cover;
+	font-size: var(--font-base);
+}
+
+h1, h2, h3, h4, h5, h6
+{
+    margin: 0;
+    padding: 0;
+	font-family: var(--font-heading);
+}
+
+h1{
+	padding-bottom: 3px;
+	border-bottom: 5px solid var(--brand);
+}
+
+p{
+	text-align: justify;
+}
+
+ul {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	overflow: hidden;
+}
+
+p a{
+	color: var(--link) !important;
+}
+a{
+	color: var(--link);
+}
+p, hr{
+	margin: 0;
+	padding: 0;
+}
+li a {
+	margin: 0;
+	padding: 0;
+	height: 75px;
+	width: 125px;
+	display: block;
+	color: white;
+	text-align: center;
+	text-decoration: none;
+}
+p, a, label, input, li, ul, ol, div, span{
+	font-family: var(--font-body);
+}
+html, body {
+	margin: 0;
+	padding: 0;
+	font-family: 'Calibri', sans-serif;
+	text-align: left;
+	overflow-x: none !important;
+	scroll-behavior: smooth;
+	color: var(--ink);
+}
+ul, li {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	overflow: hidden;
+}
+button{
+	background-color: transparent;
+	border: none;
+}
+.search_form{
+    display: flex;
+    align-items: center;
+    justify-content: right;
+	flex-wrap: wrap;
+	gap: 10px;
+}
+.search_form > * {
+    flex: 1 1 calc(25% - 10px);
+}
+.search_form button,
+.search_form a {
+	margin: 0;
+	flex: 0 1 auto;
+    min-width: fit-content;
+}
+.search_form button:hover,
+.search_form a:hover {
+	transform: scale(1.01);
+}
+.universal_form {
+	margin: 0 auto;
+	padding: 70px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	box-shadow: 0px 0px 3px var(--ink);
+	width: 100%;
+	max-width: 900px;
+	min-width: 300px;
+	border-radius: 20px;
+}
+.universal_form form{
+	width: 100%;
+}
+.universal_form form h4{
+	width: 100%;
+	text-align: center;
+	font-size: var(--font-label);
+	padding: 0;
+	margin: 0;
+	margin-bottom: 10px;
+}
+.universal_form label{
+	display: flex;
+	font-size: var(--font-label);
+	padding: 0;
+	margin: 0;
+	margin-bottom: 5px;
+	width: 100%;
+}
+input[type="text"], input[type="email"], input[type="date"], input[type="password"], input[type="number"], input[type="month"], select{ 
+	font-size: var(--font-input);
+	padding: 7px 12px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border: 2px solid var(--brand);
+	height: 40px;
+	width: 100%;
+	border-radius: 15px;
+}
+select{
+	cursor: pointer;
+}
+.universal_form form button, input[type="submit"]{ 
+	margin: 0 auto;
+	margin-top: 20px;
+	height: 50px;
+	width: 80%;
+	border-radius: 15px;
+}
+.universal_form form button:hover, input[type="submit"]:hover{ 
+	transform: scale(1.02);
+}
+/*CUSTOM CHECKBOX*/
+.container {
+	display: inline-block;
+	position: relative;
+	cursor: pointer;
+	margin-top: 20px !important;
+	font-size: var(--font-input) !important;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+	vertical-align: top;
+  }
+  
+  /* Hide the browser's default checkbox */
+  .container input {
+	position: absolute;
+	opacity: 0;
+	cursor: pointer;
+	height: 0;
+	width: 0;
+  }
+  
+  /* Create a custom checkbox */
+  .checkmark {
+	position: absolute;
+	top: 0;
+	left: 0;
+	margin-top: 5px;
+	height: 18px;
+	width: 18px;
+	background-color: white;
+	border: 2px solid;
+	border-color: var(--brand);
+	border-radius: 3px;
+  }
+  
+  /* When the checkbox is checked, add a blue background */
+  .container input:checked ~ .checkmark {
+	background-color: var(--brand);
+  }
+  
+  /* Create the checkmark/indicator (hidden when not checked) */
+  .checkmark:after {
+	content: "";
+	position: absolute;
+	display: none;
+  }
+  
+  /* Show the checkmark when checked */
+  .container input:checked ~ .checkmark:after {
+	display: block;
+  }
+  
+  /* Style the checkmark/indicator */
+  .container .checkmark:after {
+	left: 5px;
+	top: 1px;
+	width: 5px;
+	height: 10px;
+	border: solid white;
+	border-width: 0 3px 3px 0;
+	-webkit-transform: rotate(45deg);
+	-ms-transform: rotate(45deg);
+	transform: rotate(45deg);
+  }
+  .container p{
+	padding: 0;
+	margin: 0;
+	padding-top: 2px;
+	padding-left: 30px;
+	font-size: var(--font-base);
+	color: var(--ink);
+  }
+  /*END*/
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+	flex-direction: column;
+	padding: 15px 10px;
+	background: var(--brand-gradient);
+    box-shadow: 0px 0px 3px var(--ink);
+  }
+  header h3{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+    font-size: var(--font-header);
+    color: white;
+  }
+  header h3 img{
+	height:90px;
+	margin-right: 10px;
+	filter: drop-shadow(0px 0px 3px var(--ink));
+  }
+  	.academic_year_selector {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		gap: 10px;
+		flex-wrap: wrap;
+		flex-direction: row;;
+		width: 100%;
+		margin: 8px 0 2px;
+		margin-top: 16px;
+		font-size: 19px;
+		font-family: var(--font-body);
+		color: #fff;
+	}
+	.academic_year_selector form {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		flex-wrap: wrap;
+	}
+	.academic_year_selector label {
+		color: #fff;
+		font-weight: 700;
+	}
+	.academic_year_selector select {
+		width: auto;
+		min-width: 150px;
+		height: 32px;
+		padding: 4px 10px;
+		border-radius: 12px;
+		background: #fff;
+		font-size: 17px;
+	}
+	.academic_year_period {
+		color: #fff;
+		font-size: 19px;
+	}
+	@media only screen and (max-width: 700px) {
+		.academic_year_selector,
+		.academic_year_selector form {
+			flex-direction: column;
+			width: 100%;
+		}
+		.academic_year_selector select {
+			width: 100%;
+		}
+	}
+  .sub_menu{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: row;
+	flex-wrap: wrap;
+	margin-top: 20px;
+	background-color: white;
+	width: auto;
+	min-height: 45px;
+	border-radius: 15px;
+	gap:10px;
+	padding: 10px;
+    box-shadow: 0 -2px 8px rgba(0,0,0,0.2);	
+  }
+  .sub_menu_button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--font-label);
+    padding: 10px 20px;
+    text-decoration: none;
+	height: 35px;
+    border-radius: 12px;
+	transition: ease-in-out 0.2s;
+	color: var(--ink) !important;
+	cursor: pointer;
+  }
+  .sub_menu_button:hover{
+	transform: scale(1.05);
+  }
+  main{
+	min-height: calc(100vh - 80px);
+	padding: 50px 100px;
+	/*background: url(admin_images/page_background.png);
+	background-repeat: no-repeat;
+	background-size: cover;*/
+  }
+  footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+	padding: 20px 100px;
+    height: auto;
+	color: white;
+	background: var(--brand-gradient);
+  }
+  footer p{
+	text-align: center;
+  }
+  footer h3{
+	text-align: center;
+    font-size: var(--font-header);
+    color: white;
+  }
+  footer h5{
+	text-align: center;
+    font-size: 19px;
+    color: white;
+  }
+  footer a{
+    color: white !important;
+  }
+  .universal_button{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+    font-size: var(--font-lg);
+    padding: 0px 20px;
+	margin: 7px;
+    width: auto;
+	height: 35px;
+    color: white !important;
+    text-decoration: none;
+	background: var(--brand-gradient);
+    border-radius: 12px;
+    box-shadow: 0px 0px 3px var(--ink);
+	transition: ease-in-out 0.2s;
+	border: none;
+	cursor: pointer;
+  }
+  .universal_button:hover{
+	transform: scale(1.05);
+  }
+  .pay{
+	background: var(--pay-gradient);
+  }
+  .pay:hover {
+	background: var(--pay-hover-gradient); /* По-светъл преход */
+  }
+  .edit{
+	background: var(--edit-gradient);
+  }
+  .edit:hover {
+	background: var(--edit-hover-gradient); /* По-светъл преход */
+  }
+  .delete{
+	background: var(--delete-gradient);
+  }
+  .delete:hover {
+	background: var(--delete-hover-gradient); /* По-светъл преход */
+  } 
+  .error_text{
+	color: var(--error);
+	font-size: 15px;
+	margin-top: 3px;
+  }
+  .row{
+	font-size: var(--font-lg);
+    padding: 7px;
+    display: flex;
+    align-items: center;
+    align-items: flex-start;     
+    justify-content: space-between;
+    flex-direction: row;
+	flex-wrap: wrap;
+	min-height: 45px;
+    width: 100%;
+    border-bottom: 2px solid var(--ink);
+	transition: ease-in-out 0.15s;
+  }
+  .row:hover{
+	background-color: rgb(229, 229, 229);
+  }
+  .row .universal_button{
+    font-size: var(--font-base);
+    padding: 3px 20px;
+  }
+  .row_p{
+	display: flex;
+	justify-content: center;
+	align-items: left;
+	flex-direction: column;
+	min-height: 45px;
+	width: 60%;
+  }
+  .row_buttons_container{
+    display: flex;
+    justify-content: right;
+	flex-wrap: wrap;
+	width: 40%;
+  }
+  .title_container{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+  }
+  .title_buttons_container{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: row;
+  }
+  .title_buttons_container .universal_button{
+	height: auto;
+	gap: 10px;
+	line-height: 22px;
+	padding: 10px;
+	align-items: flex-start;
+	justify-content: center;
+  }
+  @media only screen and (max-width: 1250px) {
+		.title_buttons_container{
+			flex-wrap: wrap;
+		}
+	}
+  .pay_status_container{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+  }
+  .error_box{
+	padding: 10px;
+  }
+  /* pagination basic look */
+	.pagination {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		list-style: none;
+		padding-left: 0;
+		border-radius: 4px;
+		gap: 4px;
+	}
+
+	/* page items */
+	.page-item {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		height: 35px;
+		width: 35px;
+	}
+
+	.page-link {
+		box-sizing: border-box;
+		position: relative;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		height: 35px;
+		width: 35px;
+		color: var(--ink);
+		text-decoration: none;
+		background-color: #fff;
+		border: 2px solid var(--brand);
+		border-radius: 4px;
+		transition: background-color 0.2s, color 0.2s;
+	}
+
+	/* hover and active states */
+	.page-link:hover {
+		background-color: #e9ecef;
+		color: var(--ink);
+		text-decoration: none;
+	}
+
+	.page-item.active .page-link {
+		z-index: 1;
+		color: #fff;
+		background-color: var(--brand);
+		border-color: var(--brand);
+	}
+
+	.page-item.disabled .page-link {
+		color: var(--ink);
+		pointer-events: none;
+		background-color: #fff;
+		border: 2px solid var(--brand);
+	}
+
+	/* optional: nicer arrows */
+	.page-link:contains('‹'), .page-link:contains('›') {
+		font-weight: bold;
+		font-size: var(--font-base);
+	}
+
+	
+.cookie-banner {
+    position: fixed;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-wrap: wrap;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: var(--brand);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    box-shadow: 0 -2px 8px rgba(0,0,0,0.2);
+    z-index: 9999;
+}
+.cookie-banner a {
+    color: white !important;
+    text-decoration: underline;
+}
+.cookie-banner button {
+    margin-left: 10px;
+    background: white;
+    color: var(--brand) !important;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+/* Fullscreen overlay */
+#page-loader {
+    position: fixed;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+
+/* Spinner circle */
+#page-loader .loader-spinner {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 4px solid var(--brand);
+    border-top-color: transparent;
+    animation: spin 0.7s linear infinite;
+}
+
+/* Hide loader when page is ready */
+#page-loader.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Скриваме чекбокса – не ни трябва визуално */
+.nav_toggle {
+    display: none;
+}
+
+/* Хедър заглавие */
+.site_title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 10px 0;
+}
+
+/* Десктоп по подразбиране: менюто си е видимо, бургерът скрит */
+.sub_menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.nav_toggle_label {
+    display: none; /* по подразбиране да не се вижда на десктоп */
+}
+
+.burger_menu_container {
+  -webkit-user-select: none; /* Safari */
+  -ms-user-select: none; /* IE 10 and IE 11 */
+  user-select: none; /* Standard syntax */
+  display: inline-block;
+  cursor: pointer;
+}
+
+.bar1, .bar2, .bar3 {
+  width: 35px;
+  height: 5px;
+  background-color: var(--ink);
+  margin: 6px 0;
+  transition: 0.4s;
+}
+
+.change .bar1 {
+  transform: translate(0, 11px) rotate(-45deg);
+}
+
+.change .bar2 {opacity: 0;}
+
+.change .bar3 {
+  transform: translate(0, -11px) rotate(45deg);
+}
+
+/* Мобилен режим */
+@media (max-width: 768px) {
+    .mobile_nav {
+        position: relative;
+		width: 100%;
+    }
+
+    /* показваме бургер бутона на мобилно */
+    .nav_toggle_label {
+        display: inline-flex;
+        align-items: center;
+		justify-content: center;
+        gap: 6px;
+        cursor: pointer;
+        padding: 8px 20px;
+        border-radius: 15px;
+        background: white;
+        color: var(--ink);
+        margin-top: 15px;
+		width: 100%;
+    }
+
+    .nav_toggle_label .nav_text {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		font-family: var(--font-heading);
+        font-size: var(--font-label);
+		color: var(--ink);
+    }
+
+    /* по подразбиране менюто да е скрито на мобилно */
+    .sub_menu {
+        display: none;
+        flex-direction: column;
+        gap: 4px;
+        background: #ffffff;
+        padding: 10px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    /* когато чекбоксът е чекнат → показваме менюто */
+    .nav_toggle:checked ~ .sub_menu {
+        display: flex;
+    }
+
+    /* по избор: бутоните да са на цял ред */
+    .sub_menu_button {
+        width: 100%;
+        text-align: left;
+    }
+	.menu_separator{
+		display: none;
+	}
+}
+
+@media only screen and (max-width: 1200px) {
+	.search_form > * {
+		flex: 1 1 calc(50% - 10px);
+	}
+}
+@media only screen and (max-width: 1050px) {
+	header h3{
+		font-size: 29px;
+	}
+	
+	.title_buttons_container{
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		margin-top: 15px;
+		width: 100% ;
+	}
+	.title_buttons_container form{
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: 100%;
+	}
+	.universal_button{
+		display: flex;
+		width: 100%;
+		margin: 7px 0;
+	}
+	.row_buttons_container{
+		margin-top: 15px;
+		width: 100%;
+	}
+	.row_buttons_container form{
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: 100%;
+	}
+	.row_p{
+		width: 100%;
+	}
+}
+@media only screen and (max-width: 800px) {
+	header h3{
+		text-align: center;
+		flex-direction: column;
+		font-size: var(--font-label);
+	}
+	header h3 img{
+		margin-right: 0px;
+		margin-bottom: 10px;
+		height: 120px;
+	}
+	.universal_form {
+		padding: 50px;
+		box-shadow: none;
+	}
+	main{
+		padding: 20px;
+	}
+	footer{
+		padding: 20px;
+	}
+}
+@media only screen and (max-width: 700px) {
+	.search_form > * {
+		flex: 1 1 calc(100%);
+	}
+	.search_form button,
+	.search_form a {
+		min-width: 100%;
+	}
+	.universal_form {
+		padding: 0;
+		box-shadow: none;
+	}
+}

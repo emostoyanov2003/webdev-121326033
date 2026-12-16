@@ -1,0 +1,27 @@
+/* Values taken from the provided reference stylesheet and its page styles. */
+:root {
+    --brand:#0577d9; --brand-middle:#08c8f0; --brand-teal:#11f2f5;
+    --brand-gradient:linear-gradient(135deg,var(--brand) 0%,var(--brand-middle) 50%,var(--brand-teal) 100%);
+    --on-brand:#ffffff;
+    --ink:#333333; --surface:#ffffff; --canvas:#ffffff; --link:#551a8b;
+    --muted:#555555; --border:#d8d8d8; --subtle:#f0f0f0; --focus:#173f88; --error:#c0392b;
+    --pay-start:#28a745; --pay-end:#66d17a; --pay-hover:#a3e6b4;
+    --edit-start:#ff9800; --edit-end:#ffc107; --edit-hover:#ffe57f;
+    --delete-start:#e7505a; --delete-end:#ff9671; --delete-hover:#ffd1c1;
+    --secondary-start:#999999; --secondary-end:#bbbbbb;
+    --pay-gradient:linear-gradient(135deg,var(--pay-start),var(--pay-end));
+    --pay-hover-gradient:linear-gradient(135deg,var(--pay-end),var(--pay-hover));
+    --edit-gradient:linear-gradient(135deg,var(--edit-start),var(--edit-end));
+    --edit-hover-gradient:linear-gradient(135deg,var(--edit-end),var(--edit-hover));
+    --delete-gradient:linear-gradient(135deg,var(--delete-start),var(--delete-end));
+    --delete-hover-gradient:linear-gradient(135deg,var(--delete-end),var(--delete-hover));
+    --secondary-gradient:linear-gradient(135deg,var(--secondary-start),var(--secondary-end));
+    --warning-bg:#fff2b3; --positive-bg:#b5f5b9; --negative-bg:#ffb3b3;
+    --positive:#145628; --negative:#992333; --warning:#73450d;
+    --info:#164c73; --info-bg:#e5f3fd; --success-note:#d9f9df; --error-note:#ffe0e0;
+    --font-body:Nunito; --font-heading:Comfortaa;
+    --font-base:21px; --font-lg:23px; --font-label:25px; --font-input:18px; --font-header:37px; --font-sm:17px;
+    --space-1:5px; --space-2:10px; --space-3:15px; --space-4:20px; --space-5:30px; --space-6:50px; --space-7:70px;
+    --radius-sm:4px; --radius-md:12px; --radius-field:15px; --radius-lg:20px;
+    --cookie-inset:0px;
+}

@@ -1,0 +1,1204 @@
+{
+  "standard_geometry_checks": 129,
+  "contrast_mode": "high (explicit opt-in)",
+  "default_style": {
+    "headerText": "rgb(255, 255, 255)",
+    "headerGradient": "linear-gradient(135deg, rgb(5, 119, 217) 0%, rgb(8, 200, 240) 50%, rgb(17, 242, 245) 100%)",
+    "headerFont": "37px",
+    "logoHeight": "90px",
+    "formMaxWidth": "900px",
+    "formPadding": "70px",
+    "inputBorder": "rgb(5, 119, 217)",
+    "inputHeight": "40px",
+    "loginButtonHeight": "50px",
+    "menuItemHeight": "35px",
+    "mainPadding": "50px 100px",
+    "buttonText": "rgb(255, 255, 255)"
+  },
+  "default_white_text_minimum_ratio": 1.4,
+  "viewport_checks": 129,
+  "checks": [
+    {
+      "page": "login",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "login",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "login",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "register",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "register",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "register",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "forgot-password",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "forgot-password",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "forgot-password",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "reset-password",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "reset-password",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "reset-password",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "terms",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "terms",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "terms",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "privacy",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "privacy",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "privacy",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "cookies",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "cookies",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "cookies",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "parent-home",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "parent-home",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "parent-home",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "parent-fees",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "parent-fees",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "parent-fees",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "parent-visits",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "parent-visits",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "parent-visits",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "parent-payments",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "parent-payments",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "parent-payments",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "parent-application",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "parent-application",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "parent-application",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "parent-edit",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "parent-edit",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "parent-edit",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "parent-settings",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "parent-settings",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "parent-settings",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "mcp-token",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "mcp-token",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "mcp-token",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "stripe-checkout",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "stripe-checkout",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "stripe-checkout",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "stripe-order",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "stripe-order",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "stripe-order",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "stripe-declined",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "stripe-declined",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "stripe-declined",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "stripe-paid",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "stripe-paid",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "stripe-paid",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-home",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-home",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-home",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-attendance",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-attendance",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-attendance",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-attendance-cohort",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-attendance-cohort",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-attendance-cohort",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-child-visits",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-child-visits",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-child-visits",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-visit-edit",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-visit-edit",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-visit-edit",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-visit-deletion-create",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-visit-deletion-create",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-visit-deletion-create",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-visit-create",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-visit-create",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-visit-create",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-payment-report",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-payment-report",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-payment-report",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-visit-report",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-visit-report",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "teacher-visit-report",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-home",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-home",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-home",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-users",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-users",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-users",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-user-role",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-user-role",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-user-role",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-user-create",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-user-create",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-user-create",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-kindergartens",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-kindergartens",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-kindergartens",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-kindergarten-edit",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-kindergarten-edit",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-kindergarten-edit",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-kindergarten-create",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-kindergarten-create",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-kindergarten-create",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-applications",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-applications",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-applications",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-applications-approved",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-applications-approved",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-applications-approved",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-visit-deletion",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-visit-deletion",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-visit-deletion",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-child-discount",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-child-discount",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-child-discount",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-kindergarten-payment-history",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-kindergarten-payment-history",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-kindergarten-payment-history",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-payment-report",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-payment-report",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-payment-report",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-visits-report",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-visits-report",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-visits-report",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-pending",
+      "width": 380,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-pending",
+      "width": 768,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    },
+    {
+      "page": "admin-pending",
+      "width": 1280,
+      "horizontal_overflow": false,
+      "standard_mode_same_geometry": true,
+      "contrast_violations": 0,
+      "axe_incomplete": 1
+    }
+  ],
+  "overflows": [],
+  "contrast_violations": [],
+  "token_contrast": [
+    {
+      "text": "--on-gradient",
+      "background": "--brand",
+      "ratio": 4.65
+    },
+    {
+      "text": "--on-gradient",
+      "background": "--brand-middle",
+      "ratio": 10.53
+    },
+    {
+      "text": "--on-gradient",
+      "background": "--brand-teal",
+      "ratio": 15.04
+    },
+    {
+      "text": "--on-gradient",
+      "background": "--pay-start",
+      "ratio": 6.7
+    },
+    {
+      "text": "--on-gradient",
+      "background": "--pay-end",
+      "ratio": 10.97
+    },
+    {
+      "text": "--on-gradient",
+      "background": "--pay-hover",
+      "ratio": 14.54
+    },
+    {
+      "text": "--on-gradient",
+      "background": "--edit-start",
+      "ratio": 9.74
+    },
+    {
+      "text": "--on-gradient",
+      "background": "--edit-end",
+      "ratio": 12.88
+    },
+    {
+      "text": "--on-gradient",
+      "background": "--edit-hover",
+      "ratio": 16.77
+    },
+    {
+      "text": "--on-gradient",
+      "background": "--delete-start",
+      "ratio": 5.69
+    },
+    {
+      "text": "--on-gradient",
+      "background": "--delete-end",
+      "ratio": 9.85
+    },
+    {
+      "text": "--on-gradient",
+      "background": "--delete-hover",
+      "ratio": 15.14
+    },
+    {
+      "text": "--on-gradient",
+      "background": "--secondary-start",
+      "ratio": 7.37
+    },
+    {
+      "text": "--on-gradient",
+      "background": "--secondary-end",
+      "ratio": 10.94
+    },
+    {
+      "text": "--brand-dark",
+      "background": "--surface",
+      "ratio": 7.04
+    },
+    {
+      "text": "--ink",
+      "background": "--surface",
+      "ratio": 12.63
+    },
+    {
+      "text": "--muted",
+      "background": "--canvas",
+      "ratio": 7.46
+    },
+    {
+      "text": "--link",
+      "background": "--surface",
+      "ratio": 11.01
+    },
+    {
+      "text": "--warning",
+      "background": "--warning-bg",
+      "ratio": 7.19
+    },
+    {
+      "text": "--positive",
+      "background": "--positive-bg",
+      "ratio": 6.99
+    },
+    {
+      "text": "--negative",
+      "background": "--negative-bg",
+      "ratio": 4.67
+    },
+    {
+      "text": "--info",
+      "background": "--info-bg",
+      "ratio": 8.02
+    }
+  ],
+  "keyboard_login_menu_application_admin_approval_teacher_attendance_ai_and_demo_payment": "passed",
+  "live_local_mcp": "passed",
+  "summary_four_states": "passed",
+  "ai_progress_fallback_failure": "passed",
+  "ai_initial_hidden_no_request": "passed",
+  "ai_verified_ui_with_fixture": "passed",
+  "axe_manual_review": {
+    "element_checks": 1809,
+    "reason_counts": {
+      "bgGradient": 1803,
+      "elmPartiallyObscured": 6
+    },
+    "representative_examples": {
+      "bgGradient": {
+        "screen": "login",
+        "width": 380,
+        "target": [
+          ".site_title"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+      },
+      "elmPartiallyObscured": {
+        "screen": "mcp-token",
+        "width": 380,
+        "target": [
+          "#mcp-token"
+        ],
+        "reason": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+      }
+    },
+    "note": "Gradient/background cases flagged for manual review by axe; 22 palette pairs checked independently. No automatically detected violations in high-contrast mode."
+  },
+  "theme": "Original System1 visual identity, neutral logo; separate high-contrast mode; AI result hidden initially for parents",
+  "reference_css_sha256": "daedbe2598b223959e19e1b8d12db5ce51b22e7ede9cda164f922cd854553350",
+  "neutral_logo_sha256": "32d6472966abb949bdf842fa0312a976e4cf8c06df5515e526947be64df9a773",
+  "audit_date": "2026-11-27"
+}
